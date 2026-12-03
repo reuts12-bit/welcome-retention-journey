@@ -17,7 +17,9 @@
 
 הסקיל כתוב כקובץ טקסט, כך שאפשר להפעיל אותו בכל כלי בינה מלאכותית שמקבל הוראות או קבצים.
 
-**כלי שתומך בסקילים,** כמו Claude: מורידים את [claude-skill.zip](claude-skill.zip) ומעלים אותו כמו שהוא כסקיל.
+**Claude בתשלום:** בתפריט Customize, לשונית Plugins, לוחצים Add ואז Add marketplace ואז Add from a repository, מדביקים את הקישור למאגר הזה ומתקינים את `welcome-retention-journey`.
+
+**Claude, בהעלאת קובץ:** מורידים את [claude-skill.zip](claude-skill.zip) ומעלים אותו כמו שהוא כסקיל.
 
 **פרויקט, GPT מותאם, Gem או סוכן ארגוני:** מעלים את `welcome-retention-journey.md`, את `LICENSE.md` ואת תיקיית `templates` כקובצי ידע, ובשדה ההוראות כותבים:
 

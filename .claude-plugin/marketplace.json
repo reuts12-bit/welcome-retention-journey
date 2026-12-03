@@ -1,0 +1,8 @@
+{
+  "name": "agili",
+  "description": "הסקילים של רעות כהן, Agili",
+  "owner": { "name": "Reut Cohen", "email": "reut@agili.co.il" },
+  "plugins": [
+    { "name": "welcome-retention-journey", "source": "./", "description": "בניית מסע וולקאם שמגדיל את הרכישה השנייה" }
+  ]
+}
