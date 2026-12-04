@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>מסע וולקאם - {{שם המותג}}</title>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{--pink:#d92a63;--ink:#141214;--cream:#faf5ee;--soft:#fdeaf0;--line:#e9dfd3;--mute:#6d656a}
+  @page{size:A4;margin:0}
+  *{box-sizing:border-box;margin:0;padding:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body{font-family:Heebo,Arial,sans-serif;color:var(--ink);font-size:11.5pt;line-height:1.5}
+  .page{width:210mm;height:297mm;padding:15mm 15mm 18mm;background:var(--cream);position:relative;overflow:hidden;break-after:page}
+  .page:last-child{break-after:auto}
+  h1{font-size:30pt;font-weight:900;line-height:1.15}
+  h2{font-size:17pt;font-weight:800;margin:7mm 0 3.5mm}
+  h2:first-child{margin-top:0}
+  h2 b{display:inline-block;width:9mm;height:9mm;line-height:9mm;text-align:center;border-radius:50%;background:var(--pink);color:#fff;font-size:11pt;margin-left:3mm;vertical-align:2px}
+  .hero{background:var(--ink);color:#fff;border-radius:6mm;padding:9mm}
+  .hero small{color:#ff8fb2;font-weight:700;font-size:11pt}
+  .hero p{margin-top:4mm;font-size:13pt}
+  .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:3.5mm}
+  .kpi{background:#fff;border:1px solid var(--line);border-radius:4mm;padding:4mm;text-align:center}
+  .kpi strong{display:block;font-size:24pt;font-weight:900;color:var(--pink);line-height:1.2}
+  .kpi span{display:block;font-size:9.5pt;font-weight:700}
+  .kpi em{display:block;font-style:normal;font-size:8.5pt;color:var(--mute)}
+  .card{background:#fff;border:1px solid var(--line);border-radius:4mm;padding:4mm 5mm;margin-bottom:3mm;break-inside:avoid}
+  .card h3{font-size:12.5pt;font-weight:800}
+  .tag{display:inline-block;background:var(--soft);color:var(--pink);border-radius:10mm;padding:0 3mm;font-size:8.5pt;font-weight:700}
+  table{width:100%;border-collapse:separate;border-spacing:0;background:#fff;border:1px solid var(--line);border-radius:4mm;overflow:hidden;font-size:10pt}
+  th{background:var(--ink);color:#fff;text-align:right;padding:2.5mm 3mm;font-weight:700}
+  td{padding:2.5mm 3mm;border-top:1px solid var(--line);vertical-align:top}
+  .flow{display:flex;flex-direction:column;align-items:center}
+  .step{width:140mm;background:#fff;border:1.5px solid var(--ink);border-radius:4mm;padding:2.5mm 5mm;text-align:center}
+  .step i{display:block;font-style:normal;color:var(--pink);font-weight:800;font-size:9.5pt}
+  .step.new{background:var(--soft);border-color:var(--pink)}
+  .arrow{width:2px;height:5mm;background:var(--ink);position:relative}
+  .arrow::after{content:"";position:absolute;bottom:0;right:-3px;border:4px solid transparent;border-top-color:var(--ink);border-bottom:0}
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:6mm;width:140mm}
+  footer{position:absolute;bottom:7mm;right:15mm;left:15mm;font-size:7.5pt;color:var(--mute);border-top:1px solid var(--line);padding-top:2mm}
+  .cta{position:absolute;bottom:18mm;right:15mm;left:15mm;display:flex;align-items:center;gap:7mm;background:var(--ink);color:#fff;border-radius:6mm;padding:7mm 8mm}
+  .cta img{width:38mm;height:38mm;border-radius:50%;flex:none}
+  .cta h3{font-size:16pt;font-weight:900;line-height:1.3}
+  .cta a{display:inline-block;text-decoration:none;font-weight:800;border-radius:10mm;padding:2mm 6mm;margin:4mm 0 0 3mm;font-size:11pt;background:var(--pink);color:#fff}
+  .cta a.alt{background:#fff;color:var(--ink)}
+  .cta p{margin-top:2.5mm;font-size:9.5pt;color:#d9d2d5}
+</style>
+</head>
+<body>
+
+<!-- עמוד 1: איפה אתם היום -->
+<section class="page">
+  <div class="hero">
+    <small>מסע וולקאם · {{שם המותג}} · {{תאריך}}</small>
+    <h1>{{כותרת עם התובנה המרכזית}}</h1>
+    <p>{{שורה תחתונה בשלושה משפטים: מה ראינו, איזה מסע מציעים, מה עושים קודם}}</p>
+  </div>
+  <h2><b>1</b>המספרים החשובים</h2>
+  <div class="kpis">
+    <div class="kpi"><strong>{{מספר}}</strong><span>מצטרפים בחודש</span><em>{{נתון / הערכה / לא ידוע}}</em></div>
+    <div class="kpi"><strong>{{אחוז}}</strong><span>ממשיכים לרכישה שנייה</span><em>{{מקור}}</em></div>
+    <div class="kpi"><strong>{{אחוז}}</strong><span>מממשים את ההטבה</span><em>{{מקור}}</em></div>
+    <div class="kpi"><strong>{{ימים}}</strong><span>מרכישה ראשונה לשנייה</span><em>{{מקור}}</em></div>
+  </div>
+  <h2><b>2</b>המסע הקיים</h2>
+  <table>
+    <tr><th>מתי</th><th>מה קורה</th><th>מה חסר או חוסם</th></tr>
+    <tr><td>{{מתי}}</td><td>{{מה}}</td><td>{{פער}}</td></tr>
+  </table>
+  <h2><b>3</b>מה רוצים לשפר</h2>
+  <table>
+    <tr><th>מדד</th><th>היום</th><th>יעד לבדיקה</th></tr>
+    <tr><td>{{מדד}}</td><td>{{היום}}</td><td>{{יעד}}</td></tr>
+  </table>
+  <footer>{{שורת תחתית}}</footer>
+</section>
+
+<!-- עמוד 2: המלצות ותרשים -->
+<section class="page">
+  <h2><b>4</b>איך משפרים</h2>
+  <div class="card">
+    <span class="tag">משפר: {{מדד}}</span>
+    <h3>{{ההמלצה}}</h3>
+    <p>{{למה, לפי הנתונים והמסע של המותג}}</p>
+  </div>
+  <h2><b>5</b>מסע הלקוח החדש</h2>
+  <div class="flow">
+    <div class="step"><i>{{מתי}}</i>{{מה קורה}}</div>
+    <div class="arrow"></div>
+    <div class="step new"><i>{{מתי}} · חדש</i>{{מה קורה}}</div>
+    <div class="arrow"></div>
+    <div class="split">
+      <div class="step" style="width:auto"><i>קנו שוב</i>{{מה קורה}}</div>
+      <div class="step" style="width:auto"><i>עוד לא קנו</i>{{מה קורה}}</div>
+    </div>
+  </div>
+  <footer>{{שורת תחתית}}</footer>
+</section>
+
+<!-- עמוד 3: מדידה, בדיקה והמשך -->
+<section class="page">
+  <h2><b>6</b>מה מודדים</h2>
+  <table>
+    <tr><th>מדד</th><th>איך מחשבים</th><th>מתי בודקים</th></tr>
+    <tr><td>{{מדד}}</td><td>{{חישוב בשפה פשוטה}}</td><td>{{מתי}}</td></tr>
+  </table>
+  <h2><b>7</b>איך עושים את הבדיקה</h2>
+  <div class="card"><h3>אם לא נבדוק, לא נדע.</h3><p>{{לא חייבים חצי וחצי: איזה חלק מקבל את המסע החדש, ולמה קבוצה קטנה דורשת יותר זמן}}</p></div>
+  <table>
+    <tr><th>קבוצה</th><th>כמה מהמצטרפים</th><th>מה מקבלים</th></tr>
+    <tr><td>{{קבוצה: מסע חדש / מסע קיים / ביקורת}}</td><td>{{אחוז}}</td><td>{{מה}}</td></tr>
+  </table>
+  <div class="card" style="margin-top:3mm"><h3>1. {{צעד}}</h3><p>{{הסבר}}</p></div>
+  <footer>{{שורת תחתית}}</footer>
+</section>
+
+<!-- עמוד 4: ביקורת, אפליפט והמשך -->
+<section class="page">
+  <h2>למה משאירים קבוצת ביקורת</h2>
+  <div class="card"><p>חלק מהלקוחות היו חוזרים לקנות גם בלי הקמפיין. קבוצת הביקורת מראה כמה, וכך אפשר להבין כמה כסף באמת נכנס בגלל הקמפיין.</p></div>
+  <h2>נוסחת האפליפט</h2>
+  <table>
+    <tr><th>מה מחשבים</th><th>נוסחה</th><th>דוגמה</th></tr>
+    <tr><td>אפליפט בנקודות אחוז</td><td>שיעור הרכישה במסע פחות השיעור בביקורת</td><td>{{דוגמה}}</td></tr>
+    <tr><td>אפליפט יחסי</td><td>ההפרש חלקי השיעור בביקורת</td><td>{{דוגמה}}</td></tr>
+    <tr><td>כסף נוסף</td><td>(הכנסה נטו ממוצעת ללקוח במסע פחות הממוצע בביקורת) כפול מספר הלקוחות בקבוצת המסע. הממוצע כולל גם את מי שלא קנו</td><td>{{דוגמה}}</td></tr>
+  </table>
+  <h2><b>8</b>מה עושים אחר כך</h2>
+  <table>
+    <tr><th>אם יצא</th><th>זה אומר</th><th>עושים</th></tr>
+    <tr><td>{{תוצאה}}</td><td>{{משמעות}}</td><td>{{פעולה}}</td></tr>
+  </table>
+  <div class="cta">
+    <img src="reut.png" alt="רעות כהן">
+    <div>
+      <h3>רוצים שנעבור יחד על המסעות שלכם ונבדוק איפה אפשר להרים כסף מהרצפה?</h3>
+      <a href="mailto:reut@agili.co.il?subject=%D7%A0%D7%A2%D7%91%D7%95%D7%A8%20%D7%99%D7%97%D7%93%20%D7%A2%D7%9C%20%D7%94%D7%9E%D7%A1%D7%A2%D7%95%D7%AA">דברו איתי</a><a class="alt" href="https://agili.co.il">לאתר שלי</a>
+      <p>רעות כהן · <bdi dir="ltr">reut@agili.co.il</bdi></p>
+    </div>
+  </div>
+  <footer>{{שורת תחתית}}</footer>
+</section>
+</body>
+</html>
