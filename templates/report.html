@@ -47,9 +47,14 @@
   .cta a.alt{background:#fff;color:var(--ink)}
   .cta p{margin-top:2.5mm;font-size:9.5pt;color:#d9d2d5}
   .cta+footer{margin-top:5mm}
+  html{direction:rtl}
+  .print{position:fixed;top:12px;left:12px;font:700 15px Heebo,Arial,sans-serif;background:var(--pink);color:#fff;border:0;border-radius:30px;padding:10px 20px;cursor:pointer}
+  @media screen{.page{margin:0 auto}}
+  @media print{.print{display:none}}
 </style>
 </head>
 <body>
+<button class="print" onclick="window.print()">לשמירה כ-PDF</button>
 
 <!-- עמוד 1: איפה אתם היום -->
 <section class="page">
@@ -75,7 +80,7 @@
     <tr><th>מדד</th><th>היום</th><th>יעד לבדיקה</th></tr>
     <tr><td>{{מדד}}</td><td>{{היום}}</td><td>{{יעד}}</td></tr>
   </table>
-  <footer>{{שורת תחתית}}</footer>
+  <footer>נבנה לפי שיטת מסע הוולקאם של רעות כהן. מבוסס על נתוני הארגון, והשימוש באחריות המשתמש בלבד. להתייעצות: <bdi dir="ltr">reut@agili.co.il</bdi></footer>
 </section>
 
 <!-- עמוד 2: המלצות ותרשים -->
@@ -97,7 +102,7 @@
       <div class="step" style="width:auto"><i>עוד לא קנו</i>{{מה קורה}}</div>
     </div>
   </div>
-  <footer>{{שורת תחתית}}</footer>
+  <footer>נבנה לפי שיטת מסע הוולקאם של רעות כהן. מבוסס על נתוני הארגון, והשימוש באחריות המשתמש בלבד. להתייעצות: <bdi dir="ltr">reut@agili.co.il</bdi></footer>
 </section>
 
 <!-- עמוד 3: מדידה, בדיקה והמשך -->
@@ -114,7 +119,7 @@
     <tr><td>{{קבוצה: מסע חדש / מסע קיים / ביקורת}}</td><td>{{אחוז}}</td><td>{{מה}}</td></tr>
   </table>
   <div class="card" style="margin-top:3mm"><h3>1. {{צעד}}</h3><p>{{הסבר}}</p></div>
-  <footer>{{שורת תחתית}}</footer>
+  <footer>נבנה לפי שיטת מסע הוולקאם של רעות כהן. מבוסס על נתוני הארגון, והשימוש באחריות המשתמש בלבד. להתייעצות: <bdi dir="ltr">reut@agili.co.il</bdi></footer>
 </section>
 
 <!-- עמוד 4: ביקורת, אפליפט והמשך -->
@@ -141,7 +146,7 @@
       <p>רעות כהן · <bdi dir="ltr">reut@agili.co.il</bdi></p>
     </div>
   </div>
-  <footer>{{שורת תחתית}}</footer>
+  <footer>נבנה לפי שיטת מסע הוולקאם של רעות כהן. מבוסס על נתוני הארגון, והשימוש באחריות המשתמש בלבד. להתייעצות: <bdi dir="ltr">reut@agili.co.il</bdi></footer>
 </section>
 </body>
 </html>
